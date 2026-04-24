@@ -29,15 +29,30 @@ public class CellPhoneApplication {
         cp1.setPhoneNumber(phoneNumber);
         cp1.setOwner(owner);
 
-        System.out.println("Serial Number: " + cp1.getSerialNumber());
-        System.out.println("Model: " + cp1.getModel());
-        System.out.println("Carrier: " + cp1.getCarrier());
-        System.out.println("Phone Number: " + cp1.getPhoneNumber());
-        System.out.println("Owner: " + cp1.getOwner());
+        cp2.setSerialNumber(serialNumber);
+        cp2.setModel(model);
+        cp2.setCarrier(carrier);
+        cp2.setPhoneNumber(phoneNumber);
+        cp2.setOwner(owner);
 
+        display(cp1);
+        display(cp2);
 
+        //System.out.println("Serial Number: " + cp1.getSerialNumber());
+        //System.out.println("Model: " + cp1.getModel());
+        //System.out.println("Carrier: " + cp1.getCarrier());
+        //System.out.println("Phone Number: " + cp1.getPhoneNumber());
+        //System.out.println("Owner: " + cp1.getOwner());
 
-
+        cp1.dial(cp2.getPhoneNumber());
+        cp2.dial(cp1.getPhoneNumber());
+    }
+    public static void display(CellPhone phone) {
+        System.out.println("Serial Number: " + phone.getSerialNumber());
+        System.out.println("Model: " + phone.getModel());
+        System.out.println("Carrier: " + phone.getCarrier());
+        System.out.println("Phone Number: " + phone.getPhoneNumber());
+        System.out.println("Owner: " + phone.getOwner());
 
     }
 }

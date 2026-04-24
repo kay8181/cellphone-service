@@ -7,13 +7,16 @@ public class CellPhone {
     private String phoneNumber;
     private String owner;
 
-    public CellPhone( ) {
+    public CellPhone() {
         serialNumber = 0;
         model = "";
         carrier = "";
         phoneNumber = "";
         owner = "";
+    }
 
+    public void dial(String phoneNumber){
+        System.out.println(this.owner + "'s phone is calling " + phoneNumber);
 
     }
 
