@@ -7,7 +7,7 @@ public class CellPhoneApplication {
         Scanner scanner = new Scanner(System.in);
         CellPhone cp1 = new CellPhone ();
         CellPhone cp2 = new CellPhone ();
-        CellPhone cp3 = new CellPhone ();
+        CellPhone cp3 = new CellPhone (1000000,"iPhone", "T-mobile", "612-000-0000","Bob" );
         CellPhone cp4 = new CellPhone ();
         CellPhone cp5 = new CellPhone ();
 
@@ -49,6 +49,7 @@ public class CellPhoneApplication {
 
         display(cp1);
         display(cp2);
+        display(cp3);
 
         //System.out.println("Serial Number: " + cp1.getSerialNumber());
         //System.out.println("Model: " + cp1.getModel());
@@ -58,6 +59,8 @@ public class CellPhoneApplication {
 
         cp1.dial(cp2.getPhoneNumber());
         cp2.dial(cp1.getPhoneNumber());
+        cp1.dial(cp3.getPhoneNumber());
+
     }
     public static void display(CellPhone phone) {
         System.out.println("Serial Number: " + phone.getSerialNumber());
