@@ -7,6 +7,7 @@ public class CellPhoneApplication {
         Scanner scanner = new Scanner(System.in);
         CellPhone cp1 = new CellPhone ();
         CellPhone cp2 = new CellPhone ();
+        //new object and instantiated by calling overloaded constructor
         CellPhone cp3 = new CellPhone (1000000,"iPhone", "T-mobile", "612-000-0000","Bob" );
         CellPhone cp4 = new CellPhone ();
         CellPhone cp5 = new CellPhone ();
@@ -49,6 +50,7 @@ public class CellPhoneApplication {
 
         display(cp1);
         display(cp2);
+        //called displace() of new cell phone
         display(cp3);
 
         //System.out.println("Serial Number: " + cp1.getSerialNumber());
@@ -59,6 +61,7 @@ public class CellPhoneApplication {
 
         cp1.dial(cp2.getPhoneNumber());
         cp2.dial(cp1.getPhoneNumber());
+        //dailing new phone from one of the other phones
         cp1.dial(cp3.getPhoneNumber());
 
     }
