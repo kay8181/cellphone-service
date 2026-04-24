@@ -23,17 +23,29 @@ public class CellPhoneApplication {
         System.out.println("Who is the owner of the phone?");
         String owner = scanner.nextLine();
 
+        System.out.println("What is the serial number?");
+        int serialNumber2 = scanner.nextInt();
+        System.out.println("What is the phone model?");
+        scanner.nextLine();
+        String model2 = scanner.nextLine();
+        System.out.println("Who is the carrier?");
+        String carrier2 = scanner.nextLine();
+        System.out.println("What is the phone number?");
+        String phoneNumber2 = scanner.nextLine();
+        System.out.println("Who is the owner of the phone?");
+        String owner2 = scanner.nextLine();
+
         cp1.setSerialNumber(serialNumber);
         cp1.setModel(model);
         cp1.setCarrier(carrier);
         cp1.setPhoneNumber(phoneNumber);
         cp1.setOwner(owner);
 
-        cp2.setSerialNumber(serialNumber);
-        cp2.setModel(model);
-        cp2.setCarrier(carrier);
-        cp2.setPhoneNumber(phoneNumber);
-        cp2.setOwner(owner);
+        cp2.setSerialNumber(serialNumber2);
+        cp2.setModel(model2);
+        cp2.setCarrier(carrier2);
+        cp2.setPhoneNumber(phoneNumber2);
+        cp2.setOwner(owner2);
 
         display(cp1);
         display(cp2);
